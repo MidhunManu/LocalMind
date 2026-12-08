@@ -7,7 +7,8 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.LocalMind.LocalMind.Model.User;
+import com.LocalMind.DTO.UserRequest;
+import com.LocalMind.DTO.UserResponse;
 import com.LocalMind.LocalMind.Service.UserService;
 
 @RestController
@@ -16,8 +17,8 @@ public class UserController {
 	private UserService userService;
 
 	@PostMapping ("/register")
-	public ResponseEntity<User> reginsterUser(@RequestBody User user) {
-		User savedUser = this.userService.register(user);
+	public ResponseEntity<UserResponse> reginsterUser(@RequestBody UserRequest user) {
+		UserResponse savedUser = this.userService.register(user);
 		return ResponseEntity.status(HttpStatus.CREATED).body(savedUser);
 	}
 }
