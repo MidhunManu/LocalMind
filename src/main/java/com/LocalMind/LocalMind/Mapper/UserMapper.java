@@ -1,10 +1,10 @@
-package com.LocalMind.Mapper;
+package com.LocalMind.LocalMind.Mapper;
 
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 
-import com.LocalMind.DTO.UserRequest;
-import com.LocalMind.DTO.UserResponse;
+import com.LocalMind.LocalMind.DTO.UserRequest;
+import com.LocalMind.LocalMind.DTO.UserResponse;
 import com.LocalMind.LocalMind.Model.User;
 
 @Mapper (componentModel = "spring")

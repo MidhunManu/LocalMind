@@ -1,4 +1,4 @@
-package com.LocalMind.DTO;
+package com.LocalMind.LocalMind.DTO;
 
 public record UserRequest(
 	String name,
