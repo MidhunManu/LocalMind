@@ -26,7 +26,7 @@ public class Document {
 
 	@ManyToOne
 	@JoinColumn (name = "user_id")
-	private Long userId;
+	private User user;
 
 	@Column (name = "filename", nullable = false, unique = true)
 	private String fileName;

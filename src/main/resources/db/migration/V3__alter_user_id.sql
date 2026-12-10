@@ -1,0 +1,2 @@
+ALTER TABLE document
+ALTER COLUMN user_id TYPE BIGINT;
