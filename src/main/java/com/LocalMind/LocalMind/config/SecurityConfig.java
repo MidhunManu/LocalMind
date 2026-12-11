@@ -36,7 +36,7 @@ public class SecurityConfig {
             	.requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
                 .requestMatchers(
                     HttpMethod.POST,
-                    "/register",
+                    "/users/register",
                     "/login"
                 ).permitAll()
 
