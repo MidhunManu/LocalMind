@@ -40,7 +40,7 @@ public class UserController {
 	@GetMapping
 	public ResponseEntity<List<UserResponse>> index(
 		@RequestParam (defaultValue = "0") int page,
-		@RequestParam (defaultValue = "1") int size
+		@RequestParam (defaultValue = "10") int size
 	) {
 		List<UserResponse> users = this.userService.index(page, size);
 		return ResponseEntity.ok(users);
