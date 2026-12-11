@@ -42,7 +42,9 @@ public class SecurityConfig {
 
                 .requestMatchers(
                 	HttpMethod.GET,
-                	"/health"
+                	"/health",
+                    "/users",
+                    "/users/**"
                 ).permitAll()
 
                 .anyRequest().authenticated()
